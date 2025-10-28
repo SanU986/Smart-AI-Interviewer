@@ -1,0 +1,442 @@
+{
+  "demo@example.com": {
+    "email": "demo@example.com",
+    "password": "password123",
+    "name": "Demo User",
+    "created_at": "2025-10-11T00:03:50.382950",
+    "sessions": []
+  },
+  "sanikannalawade@coep.sveri.ac.in": {
+    "email": "sanikannalawade@coep.sveri.ac.in",
+    "password": "Sanika@2710",
+    "name": "Sanika nagesh nalawade",
+    "created_at": "2025-10-11T11:50:23.320207",
+    "sessions": [
+      {
+        "timestamp": "2025-10-28T08:34:33.234590",
+        "qa_pairs": [],
+        "duration": 0,
+        "resume_context": {
+          "education": [
+            "mail.com \u2022linkedin.com/in/akshay-patil-b5716",
+            "Backend Developer Intern [Python, Streamlit, Mysql] Jan 2024"
+          ],
+          "experience": [
+            "\u2022Accelerated user interaction by implementing ReactJS framework, seamlessly integrating front-end and back-end systems; reduced page load time by 40% and improved overall user experience ACADEMIC PROJ"
+          ],
+          "skills": [
+            "Python",
+            "Docker",
+            "Java",
+            "Pandas",
+            "Tensorflow",
+            "React",
+            "Aws",
+            "Azure",
+            "Github",
+            "Git",
+            "Mysql",
+            "Django",
+            "Numpy",
+            "Pytorch",
+            "Oracle"
+          ],
+          "summary": "\u2022 Introduced a short notes in summerization format by noting each word in syntactically auto correct"
+        },
+        "average_score": 0,
+        "session_id": "b2f08995-e133-49b6-9ce5-26baff5f3209"
+      },
+      {
+        "timestamp": "2025-10-28T07:32:14.963363",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 4,
+        "overall_score": 0,
+        "qa_pairs": [
+          {
+            "question": "Can you walk me through your resume and highlight your most relevant experiences?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "What motivated you to apply for this position?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you describe a challenging technical problem you solved recently?",
+            "answer": "Sorry, can you repeat?",
+            "feedback": "STAR method feedback:\n\u274c STAR structure incomplete. Remember:\n  - Describe the Situation/context\n  - Explain the Task/objective\n  - Detail your specific Actions\n  - Share the Results/outcome\n",
+            "score": 0
+          },
+          {
+            "question": "How do you approach code review and ensuring code quality?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          }
+        ],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "ebe34d3c-e4bc-48f1-a3a5-c8dcb6abbfcf"
+      }
+    ],
+    "resumes": [
+      {
+        "timestamp": "2025-10-28T08:34:14.222230",
+        "resume_data": {
+          "skills": [
+            "Python",
+            "Docker",
+            "Java",
+            "Pandas",
+            "Tensorflow",
+            "React",
+            "Aws",
+            "Azure",
+            "Github",
+            "Git",
+            "Mysql",
+            "Django",
+            "Numpy",
+            "Pytorch",
+            "Oracle"
+          ],
+          "experience": [
+            "\u2022Accelerated user interaction by implementing ReactJS framework, seamlessly integrating front-end and back-end systems; reduced page load time by 40% and improved overall user experience ACADEMIC PROJ"
+          ],
+          "education": [
+            "mail.com \u2022linkedin.com/in/akshay-patil-b5716",
+            "Backend Developer Intern [Python, Streamlit, Mysql] Jan 2024"
+          ],
+          "summary": "\u2022 Introduced a short notes in summerization format by noting each word in syntactically auto correct"
+        },
+        "ats_analysis": {
+          "overall_score": 110,
+          "category_scores": {
+            "contact_info": 50,
+            "skills": 20,
+            "experience": 15,
+            "education": 15,
+            "formatting": 10
+          },
+          "feedback": [
+            "\u2705 Good ATS compatibility"
+          ],
+          "suggestions": [],
+          "missing_keywords": []
+        }
+      }
+    ]
+  },
+  "sanikanalawade9871@gmail.com": {
+    "email": "sanikanalawade9871@gmail.com",
+    "password": "Sanika@2719",
+    "name": "Sanika ",
+    "created_at": "2025-10-12T11:38:05.263304",
+    "sessions": [
+      {
+        "timestamp": "2025-10-28T10:01:22.149561",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 0,
+        "overall_score": 0,
+        "qa_pairs": [],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "9b17b2b6-55c1-41a9-b267-c735fe754ae9"
+      },
+      {
+        "timestamp": "2025-10-28T08:38:13.575323",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 1,
+        "overall_score": 0,
+        "qa_pairs": [
+          {
+            "question": "Can you walk me through your resume and highlight your most relevant experiences?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          }
+        ],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "e04813f6-dae1-4e8f-ae62-4453025ad195"
+      },
+      {
+        "timestamp": "2025-10-28T07:35:10.657872",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 3,
+        "overall_score": 0,
+        "qa_pairs": [
+          {
+            "question": "Can you walk me through your resume and highlight your most relevant experiences?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "What motivated you to apply for this position?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you describe a challenging technical problem you solved recently?",
+            "answer": "Can you repeat this question?",
+            "feedback": "STAR method feedback:\n\u274c STAR structure incomplete. Remember:\n  - Describe the Situation/context\n  - Explain the Task/objective\n  - Detail your specific Actions\n  - Share the Results/outcome\n",
+            "score": 0
+          }
+        ],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "69398a06-2279-4583-b137-4b7e61c1c3a6"
+      },
+      {
+        "timestamp": "2025-10-28T01:07:31.416911",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 0,
+        "overall_score": 0,
+        "qa_pairs": [],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "f15655a2-f186-4f71-ba4d-fb3ce0b667a8"
+      },
+      {
+        "timestamp": "2025-10-28T00:41:55.460022",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 1,
+        "overall_score": 0,
+        "qa_pairs": [
+          {
+            "question": "Walk me through your resume and highlight key experiences that make you a strong candidate.",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          }
+        ],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "47bc4b5b-7cda-4975-9095-ff09fc11c496"
+      },
+      {
+        "timestamp": "2025-10-27T23:57:30.529609",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 11,
+        "overall_score": 0,
+        "qa_pairs": [
+          {
+            "question": "Walk me through your resume and highlight key experiences that make you a strong candidate.",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you provide a specific example of how you used React in a real-world scenario?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you provide a specific example of how you used NoSQL in a real-world scenario?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you provide a specific example of how you used Java Script in a real-world scenario?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you provide a specific example of how you used SQL in a real-world scenario?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "How have you developed your skills outside of formal work experience?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Tell me about a time when you took initiative on a project, even without formal leadership responsibility.",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "If you were to improve your resume based on ATS recommendations, what changes would you prioritize and why?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "How do you stay updated with the latest developments in machine learning and AI?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Describe a challenging technical problem you faced in one of your projects and how you approached solving it.",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Based on your resume experiences, what areas are you most excited to develop further in your career?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          }
+        ],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "4742e245-7921-42b5-bf5b-0b0032cb7ba2"
+      },
+      {
+        "timestamp": "2025-10-27T23:28:28.126033",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 11,
+        "overall_score": 0,
+        "qa_pairs": [
+          {
+            "question": "Walk me through your resume and highlight key experiences that make you a strong candidate.",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you provide a specific example of how you used Node in a real-world scenario?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you provide a specific example of how you used SQL in a real-world scenario?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you provide a specific example of how you used Programming Languages: Python in a real-world scenario?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you provide a specific example of how you used NoSQL in a real-world scenario?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "How have you developed your skills outside of formal work experience?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Tell me about a time when you took initiative on a project, even without formal leadership responsibility.",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "If you were to improve your resume based on ATS recommendations, what changes would you prioritize and why?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "How do you stay updated with the latest developments in machine learning and AI?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Describe a challenging technical problem you faced in one of your projects and how you approached solving it.",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Based on your resume experiences, what areas are you most excited to develop further in your career?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          }
+        ],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "43dc9477-2d6c-458d-8ac3-d14ce09ae883"
+      },
+      {
+        "timestamp": "2025-10-27T23:22:27.185180",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 2,
+        "overall_score": 0,
+        "qa_pairs": [
+          {
+            "question": "Walk me through your resume and highlight key experiences that make you a strong candidate.",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          },
+          {
+            "question": "Can you provide a specific example of how you used Python in a real-world scenario?",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          }
+        ],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "a51718c2-e8a3-4c2f-932c-76a6979e3906"
+      },
+      {
+        "timestamp": "2025-10-27T22:34:29.257707",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 0,
+        "overall_score": 0,
+        "qa_pairs": [],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "7cfa5e04-7659-4253-9ebb-af0eff7287be"
+      },
+      {
+        "timestamp": "2025-10-23T13:35:33.403880",
+        "title": "Resume-based Mock Interview",
+        "questions_count": 1,
+        "overall_score": 0,
+        "qa_pairs": [
+          {
+            "question": "Walk me through your resume and highlight key experiences that make you a strong candidate.",
+            "answer": "",
+            "feedback": "I couldn't hear an answer. It's important to speak clearly and confidently. Let's try that again.",
+            "score": 0
+          }
+        ],
+        "status": "completed",
+        "feedback": "Keep practicing! Focus on answering the question directly and providing concrete examples.",
+        "session_id": "29c48d39-a403-4659-9547-75ae752f8db8"
+      }
+    ]
+  },
+  "sanikanalawade@gmail.com": {
+    "email": "sanikanalawade@gmail.com",
+    "password": "Sanika@2710",
+    "name": "Sanika nagesh nalawade",
+    "created_at": "2025-10-25T19:11:40.015982",
+    "sessions": []
+  },
+  "anushkaghodake@gmail.com": {
+    "email": "anushkaghodake@gmail.com",
+    "password": "Sanika@2719",
+    "name": "anushka",
+    "created_at": "2025-10-28T09:59:15.503225",
+    "sessions": []
+  }
+}
